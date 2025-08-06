@@ -1,4 +1,4 @@
-mport tkinter as tk
+import tkinter as tk
 from tkinter import messagebox
 
 current_player = "X"
@@ -87,4 +87,5 @@ def reset_game():
 # Run the game
 window = create_window()
 create_game_board(window)
+
 window.mainloop()
